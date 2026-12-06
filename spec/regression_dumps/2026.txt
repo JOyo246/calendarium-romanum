@@ -465,6 +465,7 @@ or 2027-05-30 ordinary 9 false
 - "Sabbato, hebdomada IX per annum" 3.13 green   temporale
 - "Immaculati Cordis B. Mariae Virginis" 3.12 white immaculate_heart  temporale
 - "S. Bonifatii, episcopi et martyris" 3.12 red boniface 6/5 sanctorale
+- "Memoria Sanctae Mariae in Sabbato" 3.12 white saturday_memorial_bvm  temporale
 2027-06-06 ordinary 10 false
 - "Dominica X per annum" 2.6 green   temporale
 2027-06-07 ordinary 10 false

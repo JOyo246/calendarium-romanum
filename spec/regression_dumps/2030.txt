@@ -490,6 +490,7 @@ or 2031-06-15 ordinary 11 false
 - "Sabbato, hebdomada XI per annum" 3.13 green   temporale
 - "Immaculati Cordis B. Mariae Virginis" 3.12 white immaculate_heart  temporale
 - "S Aloisii Gonzaga, religiosi" 3.12 white aloysius 6/21 sanctorale
+- "Memoria Sanctae Mariae in Sabbato" 3.12 white saturday_memorial_bvm  temporale
 2031-06-22 ordinary 12 false
 - "Dominica XII per annum" 2.6 green   temporale
 2031-06-23 ordinary 12 true

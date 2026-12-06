@@ -284,6 +284,10 @@ module CalendariumRomanum
           optional_memorials = ([t] + st).collect do |celebration|
             celebration.change rank: Ranks::MEMORIAL_OPTIONAL
           end
+          # Both memorials being optional now, no obligatory memorial
+          # occurs, so the Saturday memorial is allowed too
+          # (Immaculate Heart is always on a Saturday in Ordinary Time)
+          optional_memorials << Temporale::CelebrationFactory.saturday_memorial_bvm
           ferial = temporale.send :ferial, date # ugly and evil
           return [ferial] + optional_memorials
         end

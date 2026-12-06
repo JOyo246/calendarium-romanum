@@ -476,6 +476,7 @@ or 2026-06-07 ordinary 10 false
 - "Sabbato, hebdomada X per annum" 3.13 green   temporale
 - "Immaculati Cordis B. Mariae Virginis" 3.12 white immaculate_heart  temporale
 - "S. Antonii de Padova, presbyteri et Ecclesiae doctoris" 3.12 white anthony_of_padua 6/13 sanctorale
+- "Memoria Sanctae Mariae in Sabbato" 3.12 white saturday_memorial_bvm  temporale
 2026-06-14 ordinary 11 false
 - "Dominica XI per annum" 2.6 green   temporale
 2026-06-15 ordinary 11 false

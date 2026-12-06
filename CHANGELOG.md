@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- `Calendar`: when the memorial of Immaculate Heart collides with
+  another obligatory memorial and both become optional (CDW
+  notification of 8 Dec 1998, Prot. n. 2671/98/L), the Saturday
+  Memorial of the Blessed Virgin Mary is offered too, no obligatory
+  memorial occurring that day (General Norms 15). The check for the
+  Saturday memorial ran before the memorials were made optional.
+
 ## [0.9.0] 2021-04-11
 
 ### Fixed

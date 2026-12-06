@@ -528,11 +528,18 @@ describe CR::Calendar do
           expect(c.temporale.get(date).rank).to eq CR::Ranks::MEMORIAL_GENERAL
 
           celebrations = c.day(date).celebrations
-          expect(celebrations.size).to eq 3
+          expect(celebrations.size).to eq 4
 
           expect(celebrations[0].rank).to eq CR::Ranks::FERIAL
           expect(celebrations[1..-1].collect(&:rank).uniq)
             .to eq([CR::Ranks::MEMORIAL_OPTIONAL])
+        end
+
+        # Both memorials being optional, no obligatory memorial occurs,
+        # so the Saturday memorial is allowed (General Norms 15)
+        it 'offers the Saturday memorial' do
+          expect(c.day(date).celebrations)
+            .to include(an_object_eq_to(CR::Temporale::CelebrationFactory.saturday_memorial_bvm))
         end
       end
 
