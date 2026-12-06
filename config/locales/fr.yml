@@ -30,6 +30,7 @@ fr:
     extension:
       christ_eternal_priest: Jésus Christ, prêtre éternel et souverain
       dedication: Anniversaire de la Dédicace de l'église
+      thanksgiving_us: "Jour d'Action de grâce"
     ordinary:
       sunday: '%{week} Dimanche de Temps Ordinaire'
       ferial: '%{weekday}, %{week} semaine de Temps Ordinaire'

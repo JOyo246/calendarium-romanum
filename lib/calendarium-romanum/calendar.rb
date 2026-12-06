@@ -260,6 +260,14 @@ module CalendariumRomanum
       t = @temporale[date]
       st = @sanctorale[date]
 
+      # An optional memorial of the temporale (only extensions add
+      # them, e.g. Thanksgiving Day) is offered alongside the weekday,
+      # like optional memorials of the sanctorale
+      if t.rank == Ranks::MEMORIAL_OPTIONAL
+        st += [t]
+        t = temporale.send :ferial, date
+      end
+
       if date.saturday? &&
          @temporale.season(date) == Seasons::ORDINARY &&
          (st.empty? || st.first.rank == Ranks::MEMORIAL_OPTIONAL) &&

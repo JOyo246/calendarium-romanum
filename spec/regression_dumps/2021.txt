@@ -884,6 +884,9 @@ or 2022-10-30 ordinary 31 false
 - "S. Columbani, abbatis" 3.12 white columban 11/23 sanctorale
 2022-11-24 ordinary 34 false
 - "Ss. Andreae Dũng Lac, presbyteri, et sociorum, martyrum" 3.1 red vietnamese_martyrs 11/24 sanctorale
+or 2022-11-24 ordinary 34 false
+- "Ss. Andreae Dũng Lac, presbyteri, et sociorum, martyrum" 3.1 red vietnamese_martyrs 11/24 sanctorale
+- "Dies gratiarum actionis" 3.12 white thanksgiving_us  sanctorale
 2022-11-25 ordinary 34 false
 - "Feria sexta, hebdomada XXXIV per annum" 3.13 green   temporale
 - "S. Catharinae Alexandrinae, virginis et martyris" 3.12 red catherine_of_alexandria 11/25 sanctorale

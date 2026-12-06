@@ -887,6 +887,10 @@ or 2021-10-31 ordinary 31 true
 2021-11-25 ordinary 34 false
 - "Feria quinta, hebdomada XXXIV per annum" 3.13 green   temporale
 - "S. Catharinae Alexandrinae, virginis et martyris" 3.12 red catherine_of_alexandria 11/25 sanctorale
+or 2021-11-25 ordinary 34 false
+- "Feria quinta, hebdomada XXXIV per annum" 3.13 green   temporale
+- "S. Catharinae Alexandrinae, virginis et martyris" 3.12 red catherine_of_alexandria 11/25 sanctorale
+- "Dies gratiarum actionis" 3.12 white thanksgiving_us  sanctorale
 2021-11-26 ordinary 34 false
 - "Feria sexta, hebdomada XXXIV per annum" 3.13 green   temporale
 2021-11-27 ordinary 34 true

@@ -883,6 +883,11 @@ or 2028-10-29 ordinary 30 false
 - "Feria quinta, hebdomada XXXIII per annum" 3.13 green   temporale
 - "S. Clementis I, papae et martyris" 3.12 red clement_i 11/23 sanctorale
 - "S. Columbani, abbatis" 3.12 white columban 11/23 sanctorale
+or 2028-11-23 ordinary 33 false
+- "Feria quinta, hebdomada XXXIII per annum" 3.13 green   temporale
+- "S. Clementis I, papae et martyris" 3.12 red clement_i 11/23 sanctorale
+- "S. Columbani, abbatis" 3.12 white columban 11/23 sanctorale
+- "Dies gratiarum actionis" 3.12 white thanksgiving_us  sanctorale
 2028-11-24 ordinary 33 false
 - "Ss. Andreae Dũng Lac, presbyteri, et sociorum, martyrum" 3.1 red vietnamese_martyrs 11/24 sanctorale
 2028-11-25 ordinary 33 true

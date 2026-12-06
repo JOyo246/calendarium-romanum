@@ -30,6 +30,7 @@ cs:
     extension:
       christ_eternal_priest: Ježíše Krista, nejvyššího a věčného kněze
       dedication: Výročí posvěcení kostela
+      thanksgiving_us: Den díkůvzdání
     ordinary:
       sunday: '%{week} neděle v mezidobí'
       ferial: '%{weekday} %{week} týdne v mezidobí'

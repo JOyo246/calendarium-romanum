@@ -30,6 +30,7 @@ pt:
     extension:
       christ_eternal_priest: "Nosso Senhor Jesus Cristo, Sumo e Eterno Sacerdote"
       dedication: Aniversário da dedicação da Igreja
+      thanksgiving_us: Dia de Ação de Graças
     ordinary:
       sunday: '%{week}º Domingo do Tempo Comum'
       ferial: '%{weekday} da %{week}ª semana do Tempo Comum'

@@ -864,6 +864,9 @@ or 2029-10-28 ordinary 30 false
 - "In Praesentatione B. Mariae Virginis" 3.1 white bvm_presentation 11/21 sanctorale
 2029-11-22 ordinary 33 false
 - "S. Caeciliae, virginis et martyris" 3.1 red cecilia 11/22 sanctorale
+or 2029-11-22 ordinary 33 false
+- "S. Caeciliae, virginis et martyris" 3.1 red cecilia 11/22 sanctorale
+- "Dies gratiarum actionis" 3.12 white thanksgiving_us  sanctorale
 2029-11-23 ordinary 33 false
 - "Feria sexta, hebdomada XXXIII per annum" 3.13 green   temporale
 - "S. Clementis I, papae et martyris" 3.12 red clement_i 11/23 sanctorale
