@@ -882,6 +882,9 @@ or 2026-10-25 ordinary 30 false
 - "S. Catharinae Alexandrinae, virginis et martyris" 3.12 red catherine_of_alexandria 11/25 sanctorale
 2026-11-26 ordinary 34 false
 - "Feria quinta, hebdomada XXXIV per annum" 3.13 green   temporale
+or 2026-11-26 ordinary 34 false
+- "Feria quinta, hebdomada XXXIV per annum" 3.13 green   temporale
+- "Dies gratiarum actionis" 3.12 white thanksgiving_us  sanctorale
 2026-11-27 ordinary 34 false
 - "Feria sexta, hebdomada XXXIV per annum" 3.13 green   temporale
 2026-11-28 ordinary 34 true

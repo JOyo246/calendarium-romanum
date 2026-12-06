@@ -30,6 +30,7 @@ la:
     extension:
       christ_eternal_priest: Domini nostri Iesu Christi Summi et Aeterni Sacerdotis
       dedication: Anniversarium dedicationis ecclesiae
+      thanksgiving_us: Dies gratiarum actionis
     ordinary:
       sunday: 'Dominica %{week} per annum'
       ferial: '%{weekday}, hebdomada %{week} per annum'

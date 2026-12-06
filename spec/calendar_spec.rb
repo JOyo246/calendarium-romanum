@@ -560,6 +560,30 @@ describe CR::Calendar do
       end
     end
 
+    describe 'optional memorial of a temporale extension' do
+      let(:temporale) { CR::Temporale.new 2026, extensions: [CR::Temporale::Extensions::ThanksgivingUS] }
+      let(:calendar) { described_class.new temporale, CR::Data::GENERAL_ROMAN_ENGLISH.load }
+
+      it 'is offered alongside the weekday and the optional memorials of the day' do
+        celebrations = calendar.day(Date.new(2027, 11, 25)).celebrations
+
+        expect(celebrations.collect(&:rank))
+          .to eq [CR::Ranks::FERIAL, CR::Ranks::MEMORIAL_OPTIONAL, CR::Ranks::MEMORIAL_OPTIONAL]
+        expect(celebrations[0].symbol).to be nil # Thursday, 34th week in Ordinary Time
+        expect(celebrations[1].symbol).to be :catherine_of_alexandria
+        expect(celebrations[2].symbol).to be :thanksgiving_us
+      end
+
+      it 'is offered alone with the weekday on a free day' do
+        temporale = CR::Temporale.new 2025, extensions: [CR::Temporale::Extensions::ThanksgivingUS]
+        calendar = described_class.new temporale, CR::Data::GENERAL_ROMAN_ENGLISH.load
+        celebrations = calendar.day(Date.new(2026, 11, 26)).celebrations
+
+        expect(celebrations.collect(&:rank)).to eq [CR::Ranks::FERIAL, CR::Ranks::MEMORIAL_OPTIONAL]
+        expect(celebrations[1].symbol).to be :thanksgiving_us
+      end
+    end
+
     describe 'Saturday memorial' do
       let(:sanctorale) { double(CR::Sanctorale, solemnities: {}) }
       let(:calendar) { described_class.new(2013, sanctorale) }

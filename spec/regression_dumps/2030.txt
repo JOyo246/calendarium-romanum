@@ -873,6 +873,9 @@ or 2031-10-26 ordinary 30 false
 - "Feria quarta, hebdomada XXXIV per annum" 3.13 green   temporale
 2031-11-27 ordinary 34 false
 - "Feria quinta, hebdomada XXXIV per annum" 3.13 green   temporale
+or 2031-11-27 ordinary 34 false
+- "Feria quinta, hebdomada XXXIV per annum" 3.13 green   temporale
+- "Dies gratiarum actionis" 3.12 white thanksgiving_us  sanctorale
 2031-11-28 ordinary 34 false
 - "Feria sexta, hebdomada XXXIV per annum" 3.13 green   temporale
 2031-11-29 ordinary 34 true

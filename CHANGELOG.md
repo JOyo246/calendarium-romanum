@@ -11,6 +11,16 @@
   memorial occurring that day (General Norms 15). The check for the
   Saturday memorial ran before the memorials were made optional.
 
+### Added
+
+- `Temporale::Extensions::ThanksgivingUS`: Thanksgiving Day (fourth
+  Thursday of November), with its own Mass in the Roman Missal for the
+  dioceses of the United States
+- `Calendar`: an optional memorial of the temporale (only extensions
+  add them) is offered alongside the weekday and the optional
+  memorials of the day, like optional memorials of the sanctorale,
+  instead of replacing the weekday
+
 ## [0.9.0] 2021-04-11
 
 ### Fixed

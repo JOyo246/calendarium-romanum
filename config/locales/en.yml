@@ -30,6 +30,7 @@ en:
     extension:
       christ_eternal_priest: Our Lord Jesus Christ, The Eternal High Priest
       dedication: Anniversary of Dedication
+      thanksgiving_us: Thanksgiving Day
     ordinary:
       sunday: '%{week} Sunday in Ordinary Time'
       ferial: '%{weekday}, %{week} week in Ordinary Time'

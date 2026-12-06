@@ -60,4 +60,23 @@ describe 'Temporale extensions' do
       end
     end
   end
+
+  describe CR::Temporale::Extensions::ThanksgivingUS do
+    {
+      2025 => Date.new(2026, 11, 26),
+      2026 => Date.new(2027, 11, 25),
+      2027 => Date.new(2028, 11, 23),
+      2029 => Date.new(2030, 11, 28),
+    }.each_pair do |year, date|
+      it year.to_s do
+        temporale = CR::Temporale.new year, extensions: [extension]
+
+        celebration = temporale[date]
+        expect(celebration.symbol).to be :thanksgiving_us
+        expect(celebration.title).to have_translation 'Thanksgiving Day'
+        expect(celebration.rank).to be CR::Ranks::MEMORIAL_OPTIONAL
+        expect(celebration.colour).to be CR::Colours::WHITE
+      end
+    end
+  end
 end
